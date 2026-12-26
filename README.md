@@ -52,5 +52,5 @@ If the page does not appear immediately, wait a few minutes and check the **Acti
 - Previous/next controls and a numbered question palette.
 - Answered/unanswered status and mark-for-review flags.
 - Submit confirmation and automatic submission at zero seconds.
-- Results show raw score, percentage, estimated score out of 1000, benchmark status, and an explanation for every question.
+- Results show raw score, percentage, estimated score out of 1000, an explicit **PASS** or **FAIL**, and an explanation for every question. The site displays **PASS — Practice benchmark reached** when the estimated score is 720/1000 or higher; otherwise it displays **FAIL — Practice benchmark not reached**. This is only the practice benchmark, not an official Anthropic passing score.
 - A fresh attempt replaces the previous saved attempt.
