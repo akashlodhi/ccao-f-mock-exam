@@ -1,56 +1,39 @@
-# CCAO-F Mock Exam Website
+# Claude Certified Associate – Foundations (CCAO-F) Mock Exam
 
-A standalone, responsive, browser-based practice exam with 60 original scenario-based questions. It uses plain HTML, CSS, and JavaScript: no server, package installation, login, API key, or external runtime dependency is required.
+An independent practice exam with original scenario-based questions. It is not an official Anthropic exam, does not reproduce live exam items, and does not guarantee a passing result.
 
-## What is included
-- `index.html` — entry page (keep this at the repository root)
-- `styles.css` — responsive layout and styling
-- `app.js` — 60 questions, exam logic, timer, scoring, review, and local save/resume
+## Exam format in this practice build
+- 70 original scenario questions; 60 are scored and 10 are unscored pilot/practice items.
+- 120-minute timer, navigation palette, mark-for-review, submit confirmation, and automatic submission when time expires.
+- Single-answer and select-two questions. Select-two scoring requires both correct selections and no incorrect selections.
+- Results show raw correct answers out of 60 scored questions, a linear estimated score out of 1000, and explanations for all 70 items.
+- The 720/1000 threshold is the practice benchmark aligned to the published exam guide; a linear estimate is not the official scaled scoring algorithm.
+- Progress is saved in this browser using localStorage; it does not sync across devices or browsers.
 
-## Important note about the exam
-This is an **independent practice resource**, not an official Anthropic certification exam and not affiliated with or endorsed by Anthropic. Questions are original study questions written to cover relevant foundational themes; they are not copied from certification PDFs. The **720/1000 benchmark is a requested practice target only**, not an official passing score. The estimated score is a simple linear conversion: correct answers ÷ 60 × 1000.
+## Blueprint alignment
+The 60 scored items are allocated approximately according to the published CCAO-F Foundations exam guide:
+- Task Definition and Prompting — 9 questions (15%)
+- Output Evaluation and Quality Control — 12 questions (20%)
+- Capability, Model, and Context Selection — 9 questions (15%)
+- Workflow Design and Integration — 11 questions (about 18%)
+- Configuration and Knowledge Management — 9 questions (15%)
+- Responsible Use, Data Protection, and Governance — 10 questions (about 17%)
 
-Single-select questions require the one correct option. Select-two questions are scored only when both correct options—and no incorrect options—are selected.
+The 10 additional unscored items provide practice across the domains. They are not labelled during the exam, to keep the practice experience closer to the published format.
 
-## Run it on your computer
-1. Download and extract the ZIP.
-2. Open the extracted `ccao-f-mock-exam` folder.
-3. Double-click `index.html`. It should open in your browser.
+## Run locally
+Open `index.html` in a modern browser. No server, login, API key, build step, or external dependency is required.
 
-No installation is needed.
+## Publish manually to GitHub Pages
+1. Extract the ZIP.
+2. Open your repository on GitHub and select **Add file → Upload files**.
+3. Upload `index.html`, `styles.css`, `app.js`, and `README.md` from this folder to the repository root, replacing the old versions.
+4. Click **Commit changes**.
+5. In **Settings → Pages**, use **Deploy from a branch**, select `main` and `/(root)`, then save if needed.
+6. Wait for the Pages workflow in **Actions** to finish successfully, then refresh the published site with Ctrl+F5.
 
-## Progress and privacy
-Progress is stored in your browser's local storage. It can be resumed in the same browser profile on the same device. **It does not automatically sync between devices or browsers.** Clearing browser/site data can delete saved progress. No answers are sent to a server by this website.
-
-## Upload manually to GitHub
-You do not need to connect GitHub to ChatGPT.
-1. Download the ZIP and extract it on your computer.
-2. Open the extracted `ccao-f-mock-exam` folder. You should see `index.html`, `styles.css`, `app.js`, and `README.md` directly inside it.
-3. Sign in to GitHub and open <https://github.com/akashlodhi/ccao-f-mock-exam>.
-4. On the repository page, choose **Add file → Upload files**.
-5. Select the four files inside the extracted folder. Upload the files themselves—not an extra enclosing folder.
-6. Enter a commit message such as `Add standalone CCAO-F mock exam`.
-7. Click **Commit changes**.
-
-If the repository already contains files with these names, review the changes before committing so you do not overwrite anything you need. Keep `index.html` at the repository root.
-
-## Enable GitHub Pages
-1. Open <https://github.com/akashlodhi/ccao-f-mock-exam>.
-2. Click **Settings**.
-3. In the left sidebar, select **Pages**.
-4. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-5. Set the branch to **main** and the folder to **/(root)**.
-6. Click **Save**.
-7. Wait a few minutes. Refresh the Pages settings screen to see the published status or link.
-
-Expected public URL: <https://akashlodhi.github.io/ccao-f-mock-exam/>
-
-If the page does not appear immediately, wait a few minutes and check the **Actions** tab for the Pages deployment status. Ensure the repository is public and `index.html` is at the root.
-
-## Scoring and exam behavior
-- 60 questions, 120-minute countdown.
-- Previous/next controls and a numbered question palette.
-- Answered/unanswered status and mark-for-review flags.
-- Submit confirmation and automatic submission at zero seconds.
-- Results show raw score, percentage, estimated score out of 1000, an explicit **PASS** or **FAIL**, and an explanation for every question. The site displays **PASS — Practice benchmark reached** when the estimated score is 720/1000 or higher; otherwise it displays **FAIL — Practice benchmark not reached**. This is only the practice benchmark, not an official Anthropic passing score.
-- A fresh attempt replaces the previous saved attempt.
+## Limitations
+- This is independent study material, not affiliated with or endorsed by Anthropic.
+- Questions are original scenarios based on the published domain objectives, not official sample or live questions.
+- The scaled score is a simple linear estimate from the 60 scored items. The official exam may use a scaled scoring method that cannot be reproduced by this site.
+- Use only approved tools and follow your organisation's data-handling and AI-use policies.

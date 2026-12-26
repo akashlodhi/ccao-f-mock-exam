@@ -17,9 +17,9 @@
     <section id="welcome-screen" class="welcome panel">
       <div class="eyebrow">CLAUDE CERTIFIED ASSOCIATE FOUNDATIONS</div>
       <h1>Practice with confidence.</h1>
-      <p class="lede">A 60-question, scenario-based practice exam covering practical use of Claude, prompting, responsible AI, privacy, workflows, and evaluation.</p>
+      <p class="lede">A 70-question, scenario-based practice exam aligned to the Claude Certified Associate: Foundations domains. It includes 60 scored items and 10 unscored practice items.</p>
       <div class="stats-row">
-        <div><strong>60</strong><span>Questions</span></div><div><strong>120 min</strong><span>Time limit</span></div><div><strong>720 / 1000</strong><span>Practice benchmark</span></div>
+        <div><strong>70</strong><span>Questions (60 scored)</span></div><div><strong>120 min</strong><span>Time limit</span></div><div><strong>720 / 1000</strong><span>Practice benchmark</span></div>
       </div>
       <div class="notice"><strong>Important:</strong> This is an independent study resource, not an official Anthropic exam or score predictor. The 720/1000 benchmark is a requested practice target only. Questions are original and are not copied from certification materials.</div>
       <ul class="feature-list">
@@ -31,7 +31,7 @@
 
     <section id="exam-screen" class="exam-layout hidden">
       <div class="exam-main">
-        <div class="exam-strip"><span id="progress-label">Question 1 of 60</span><span id="answered-label">0 answered</span></div>
+        <div class="exam-strip"><span id="progress-label">Question 1 of 70</span><span id="answered-label">0 answered</span></div>
         <div class="progress-track"><div id="progress-bar"></div></div>
         <article class="question-card panel">
           <div class="question-top"><span id="topic-label" class="topic-chip">Prompting</span><span id="type-label" class="type-label">Select one</span></div>
@@ -44,7 +44,7 @@
         <div class="submit-mobile"><button id="submit-mobile-btn" class="danger">Submit exam</button></div>
       </div>
       <aside class="sidebar panel">
-        <div class="sidebar-heading"><h3>Question navigator</h3><span id="palette-count">0 / 60</span></div>
+        <div class="sidebar-heading"><h3>Question navigator</h3><span id="palette-count">0 / 70</span></div>
         <div class="legend"><span><i class="legend-dot answered"></i>Answered</span><span><i class="legend-dot review"></i>Review</span><span><i class="legend-dot"></i>Unanswered</span></div>
         <div id="palette" class="palette" aria-label="Question navigation"></div>
         <div class="sidebar-bottom"><div class="side-stat"><span>Answered</span><strong id="side-answered">0</strong></div><div class="side-stat"><span>For review</span><strong id="side-review">0</strong></div><button id="submit-btn" class="danger full-width">Submit exam</button><p class="small-muted">The exam submits automatically when the timer reaches zero.</p></div>
@@ -52,7 +52,7 @@
     </section>
 
     <section id="results-screen" class="results hidden">
-      <div class="results-hero panel"><div class="eyebrow">EXAM COMPLETE</div><h1 id="result-title">Your practice results</h1><p id="result-subtitle" class="lede"></p><div class="score-grid"><div><span>Raw score</span><strong id="raw-score">0 / 60</strong></div><div><span>Estimated score</span><strong id="scaled-score">0 / 1000</strong></div><div><span>Practice benchmark</span><strong id="benchmark-status">Not reached</strong></div></div><p class="small-muted">Estimated score is a simple linear conversion of your percentage to a 0–1000 scale. It is not an official score or a prediction of certification results.</p><div class="results-actions"><button id="retry-btn" class="primary">Try again</button><button id="review-results-btn" class="secondary">Review all questions</button></div></div>
+      <div class="results-hero panel"><div class="eyebrow">EXAM COMPLETE</div><h1 id="result-title">Your practice results</h1><p id="result-subtitle" class="lede"></p><div class="score-grid"><div><span>Raw score</span><strong id="raw-score">0 / 60 scored</strong></div><div><span>Estimated score</span><strong id="scaled-score">0 / 1000</strong></div><div><span>Practice benchmark</span><strong id="benchmark-status">Not reached</strong></div></div><p class="small-muted">Estimated score is a simple linear conversion of your percentage to a 0–1000 scale. It is not an official score or a prediction of certification results.</p><div class="results-actions"><button id="retry-btn" class="primary">Try again</button><button id="review-results-btn" class="secondary">Review all questions</button></div></div>
       <div class="review-heading"><h2>Answer review</h2><p>Every question includes the correct answer and an explanation.</p></div>
       <div id="review-list" class="review-list"></div>
     </section>
