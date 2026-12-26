@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="An independent, browser-based Claude Certified Associate Foundations practice exam.">
+  <title>CCAO-F Mock Exam | Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CCAO-F practice home"><span class="brand-mark">C</span><span>Foundations <small>MOCK EXAM</small></span></a>
+    <div class="header-meta"><span class="pill">Independent practice</span><span id="header-timer" class="timer" aria-live="off">120:00</span></div>
+  </header>
+  <main id="app" class="shell">
+    <section id="welcome-screen" class="welcome panel">
+      <div class="eyebrow">CLAUDE CERTIFIED ASSOCIATE FOUNDATIONS</div>
+      <h1>Practice with confidence.</h1>
+      <p class="lede">A 60-question, scenario-based practice exam covering practical use of Claude, prompting, responsible AI, privacy, workflows, and evaluation.</p>
+      <div class="stats-row">
+        <div><strong>60</strong><span>Questions</span></div><div><strong>120 min</strong><span>Time limit</span></div><div><strong>720 / 1000</strong><span>Practice benchmark</span></div>
+      </div>
+      <div class="notice"><strong>Important:</strong> This is an independent study resource, not an official Anthropic exam or score predictor. The 720/1000 benchmark is a requested practice target only. Questions are original and are not copied from certification materials.</div>
+      <ul class="feature-list">
+        <li>Single-select and select-two questions</li><li>Exact-match scoring for select-two</li><li>Question palette, review flags, and answer status</li><li>Progress saved locally in this browser</li>
+      </ul>
+      <p class="privacy-note">Your answers stay in this browser's local storage. Progress does not automatically sync between devices or browsers. Clearing site data may erase saved progress.</p>
+      <div class="welcome-actions"><button id="start-btn" class="primary">Start new exam</button><button id="resume-btn" class="secondary hidden">Resume saved exam</button><button id="reset-saved-btn" class="text-button hidden">Delete saved progress</button></div>
+    </section>
+
+    <section id="exam-screen" class="exam-layout hidden">
+      <div class="exam-main">
+        <div class="exam-strip"><span id="progress-label">Question 1 of 60</span><span id="answered-label">0 answered</span></div>
+        <div class="progress-track"><div id="progress-bar"></div></div>
+        <article class="question-card panel">
+          <div class="question-top"><span id="topic-label" class="topic-chip">Prompting</span><span id="type-label" class="type-label">Select one</span></div>
+          <h2 id="question-text"></h2>
+          <p id="question-instruction" class="question-instruction">Choose the best answer.</p>
+          <div id="options" class="options"></div>
+          <div class="question-actions"><button id="review-btn" class="secondary">☆ Mark for review</button><span id="saved-indicator" class="saved-indicator">Saved locally</span></div>
+        </article>
+        <div class="nav-row"><button id="prev-btn" class="secondary">← Previous</button><div class="nav-right"><button id="clear-btn" class="text-button">Clear answer</button><button id="next-btn" class="primary">Next →</button></div></div>
+        <div class="submit-mobile"><button id="submit-mobile-btn" class="danger">Submit exam</button></div>
+      </div>
+      <aside class="sidebar panel">
+        <div class="sidebar-heading"><h3>Question navigator</h3><span id="palette-count">0 / 60</span></div>
+        <div class="legend"><span><i class="legend-dot answered"></i>Answered</span><span><i class="legend-dot review"></i>Review</span><span><i class="legend-dot"></i>Unanswered</span></div>
+        <div id="palette" class="palette" aria-label="Question navigation"></div>
+        <div class="sidebar-bottom"><div class="side-stat"><span>Answered</span><strong id="side-answered">0</strong></div><div class="side-stat"><span>For review</span><strong id="side-review">0</strong></div><button id="submit-btn" class="danger full-width">Submit exam</button><p class="small-muted">The exam submits automatically when the timer reaches zero.</p></div>
+      </aside>
+    </section>
+
+    <section id="results-screen" class="results hidden">
+      <div class="results-hero panel"><div class="eyebrow">EXAM COMPLETE</div><h1 id="result-title">Your practice results</h1><p id="result-subtitle" class="lede"></p><div class="score-grid"><div><span>Raw score</span><strong id="raw-score">0 / 60</strong></div><div><span>Estimated score</span><strong id="scaled-score">0 / 1000</strong></div><div><span>Practice benchmark</span><strong id="benchmark-status">Not reached</strong></div></div><p class="small-muted">Estimated score is a simple linear conversion of your percentage to a 0–1000 scale. It is not an official score or a prediction of certification results.</p><div class="results-actions"><button id="retry-btn" class="primary">Try again</button><button id="review-results-btn" class="secondary">Review all questions</button></div></div>
+      <div class="review-heading"><h2>Answer review</h2><p>Every question includes the correct answer and an explanation.</p></div>
+      <div id="review-list" class="review-list"></div>
+    </section>
+  </main>
+  <footer><span>Independent practice project · No affiliation with Anthropic</span><span>Runs entirely in your browser</span></footer>
+  <dialog id="submit-dialog" class="confirm-dialog"><form method="dialog"><h2>Submit your exam?</h2><p id="submit-message">You can still go back and review unanswered questions.</p><div class="dialog-actions"><button value="cancel" class="secondary">Keep working</button><button id="confirm-submit" value="submit" class="danger">Submit now</button></div></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
